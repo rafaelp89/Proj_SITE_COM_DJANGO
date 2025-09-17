@@ -18,7 +18,6 @@ O objetivo deste projeto foi criar um site simples usando o Django. A intenção
 *   **Banco de Dados:**
     *   ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) (Padrão do Django, pode ser alterado)
 
-    ```
 
 <p align="center">
   Desenvolvido por Rafael Pereira 👋
